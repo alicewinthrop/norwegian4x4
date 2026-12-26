@@ -563,16 +563,26 @@ tr.ours th, tr.ours td { background: var(--glass-hi); }
 .site-nav a { color: var(--ink-2); text-decoration: none; font-weight: 500; font-size: 15px; white-space: nowrap; padding-block: 8px; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); }
 .site-nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--interval); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.brand span { white-space: nowrap; }
 @media (max-width: 760px) {
-  .masthead .shell { flex-wrap: wrap; row-gap: 0; padding-bottom: 4px; }
-  .masthead .brand { margin-right: auto; }
-  .site-nav { order: 3; width: 100%; margin-left: 0; gap: 20px; overflow-x: auto; scrollbar-width: none; }
-  .site-nav::-webkit-scrollbar { display: none; }
+  .masthead .shell { gap: 12px; }
+  .site-nav { gap: 16px; }
+  .brand span { font-size: 17px; }
+}
+@media (max-width: 440px) {
+  .site-nav a[href$="privacy-policy"] { display: none; } /* still in the footer */
 }
 @media (max-width: 360px) {
-  .masthead .shell { column-gap: 10px; }
-  .masthead .badge-link img { height: 32px; }
-  .brand span { font-size: 17px; }
+  .masthead .shell { column-gap: 14px; }
+  .brand { gap: 8px; }
+  .brand span { font-size: 15px; }
   .site-nav { gap: 12px; }
-  .site-nav a { font-size: 13px; }
+  .site-nav a { font-size: 14px; }
+  .brand img { width: 28px; height: 28px; }
 }
+
+/* ---------- guides hub ---------- */
+.article-body .guide-list { list-style: none; padding-left: 0; display: grid; gap: 12px; }
+.article-body .guide-list li { background: var(--glass); border: 1px solid var(--line); border-radius: var(--r-card); padding: 18px 22px; margin: 0; }
+.article-body .guide-list a { text-decoration: none; }
+.article-body .guide-list a:hover strong { text-decoration: underline; }
