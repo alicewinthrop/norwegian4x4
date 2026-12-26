@@ -510,3 +510,50 @@ td { color: var(--ink-2); }
 /* ---------- masthead nav link ---------- */
 .masthead .nav-link { color: var(--ink-2); text-decoration: none; font-weight: 500; font-size: 15px; white-space: nowrap; }
 .masthead .nav-link:hover { color: var(--ink); }
+
+/* ---------- zone calculator ---------- */
+.calc-form { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.field label { display: block; font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+.field .opt { color: var(--ink-3); font-weight: 400; }
+.field input {
+  width: 100%;
+  min-height: 54px;
+  padding: 0 16px;
+  font: inherit;
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--glass-hi);
+  border: 1px solid var(--line-hi);
+  border-radius: 12px;
+}
+.field input::placeholder { color: var(--ink-3); }
+.field small { display: block; margin-top: 6px; color: var(--ink-3); font-size: 14px; }
+.calc-out { display: grid; gap: 12px; margin: 22px 0 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.calc-out .stat { margin: 0; }
+.calc-out dd small { font-size: 16px; font-style: normal; font-weight: 500; color: var(--ink-2); letter-spacing: 0; }
+.calc-out .stat-note { margin-top: 6px; font-size: 14px; color: var(--ink-2); }
+.calc-out .stat-hot dt { color: var(--interval); }
+.calc-out .stat-easy dt { color: var(--recovery); }
+
+/* ---------- comparison table ---------- */
+.table-wrap.cmp table { min-width: 860px; }
+.table-wrap.cmp th, .table-wrap.cmp td { font-size: 15px; vertical-align: top; }
+.table-wrap.cmp tbody th { min-width: 150px; }
+.table-wrap .sub { display: block; font-weight: 400; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+tr.ours th, tr.ours td { background: var(--glass-hi); }
+.calc-out dd { font-size: 27px; white-space: nowrap; }
+.article-body .callout h3 { margin-top: 0; margin-bottom: 8px; }
+.article-body .callout p + p { margin-top: 12px; }
+.article-body .table-wrap.cmp, .article-body .table-wrap.feat { width: min(calc(var(--shell) - 2 * var(--gut)), calc(100vw - 2 * var(--gut))); }
+.table-wrap.feat table { min-width: 680px; }
+.table-wrap.feat th, .table-wrap.feat td { font-size: 15px; }
+.table-wrap.feat td { white-space: nowrap; }
+.yes { color: var(--inzone); font-weight: 700; font-size: 18px; }
+.best-for li.ours { color: var(--ink); }
+.article-body .best-for { list-style: none; padding-left: 0; }
+.article-body .best-for li { padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; }
+.article-body .best-for li + li { margin-top: 10px; }
+.article-body .best-for li.ours { background: var(--glass-hi); border-color: var(--line-hi); }
+.table-wrap.feat thead th { text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 600; color: var(--ink); vertical-align: bottom; line-height: 1.3; }
+.table-wrap.feat td { white-space: normal; }
