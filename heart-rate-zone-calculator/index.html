@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norwegian 4x4 Heart Rate Zone Calculator: Your Interval and Recovery Zones</title>
+<meta name="description" content="Work out your Norwegian 4x4 heart rate zones: 85 to 95% of max heart rate for the intervals, 60 to 70% for recovery. Uses your age or a measured max, with a table by age.">
+<link rel="canonical" href="https://norwegian4x4.app/heart-rate-zone-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Norwegian 4x4">
+<meta property="og:title" content="Norwegian 4x4 Heart Rate Zone Calculator: Your Interval and Recovery Zones">
+<meta property="og:description" content="Your 4x4 interval zone (85 to 95% of max heart rate) and recovery zone, from your age or a measured max.">
+<meta property="og:url" content="https://norwegian4x4.app/heart-rate-zone-calculator/">
+<meta property="og:image" content="https://norwegian4x4.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Norwegian 4x4 Heart Rate Zone Calculator: Your Interval and Recovery Zones">
+<meta name="twitter:description" content="Your 4x4 interval zone (85 to 95% of max heart rate) and recovery zone, from your age or a measured max.">
+<meta name="twitter:image" content="https://norwegian4x4.app/assets/og-image.png">
+
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@1,700;1,900&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Norwegian 4x4 heart rate zone calculator",
+  "url": "https://norwegian4x4.app/heart-rate-zone-calculator/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "description": "Works out your Norwegian 4x4 interval zone (85 to 95% of maximum heart rate) and recovery zone (60 to 70%) from your age or a measured maximum.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Norwegian 4x4",
+    "url": "https://norwegian4x4.app/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Norwegian 4x4 heart rate zone calculator",
+  "author": {
+    "@type": "Organization",
+    "name": "Norwegian 4x4",
+    "url": "https://norwegian4x4.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Norwegian 4x4",
+    "url": "https://norwegian4x4.app/"
+  },
+  "dateModified": "2026-12-26",
+  "image": "https://norwegian4x4.app/assets/og-image.png",
+  "citation": [
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Age-predicted maximal heart rate revisited",
+      "author": "Tanaka H, Monahan KD, Seals DR",
+      "datePublished": "2001",
+      "isPartOf": "Journal of the American College of Cardiology",
+      "url": "https://doi.org/10.1016/S0735-1097(00)01054-8"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Aerobic high-intensity intervals improve VO2max more than moderate training",
+      "author": "Helgerud J, et al.",
+      "datePublished": "2007",
+      "isPartOf": "Medicine and Science in Sports and Exercise",
+      "url": "https://doi.org/10.1249/mss.0b013e3180304570"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://norwegian4x4.app/heart-rate-zone-calculator/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What heart rate should I aim for in a Norwegian 4×4 interval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "85 to 95% of your maximum heart rate. For a 40-year-old with an estimated maximum of 180 bpm, that is 153 to 171 bpm. Aim to reach about 90% (162 bpm in that example) by the end of each interval; the top of the range is a ceiling, not a goal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I estimate my maximum heart rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Tanaka formula, 208 − 0.7 × age, is a common estimate and the one the Norwegian 4x4 app uses by default. For an individual it can be off by 10 bpm or more, so a measured maximum from a guided test is better if you train by heart rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why not use 220 minus age?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "220 − age is the older rule of thumb. A 2001 analysis of 351 studies found it underestimates maximum heart rate in older adults; the Tanaka formula, 208 − 0.7 × age, came out of that analysis. The two give the same answer at 40 and drift apart above and below it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my heart rate never reaches the zone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First check the effort: in the last two minutes of an interval you should only manage a few words at a time. If the effort is truly hard and your heart rate still stays below the zone, your real maximum is probably lower than the estimate. Enter a measured maximum, or use the lower number your heart rate actually reaches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the recovery zone the same as the warm-up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in the Norwegian 4x4 app the warm-up, the three-minute recoveries and the cool-down all use 60 to 70% of maximum heart rate: easy, and still moving."
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<header class="masthead">
+  <div class="shell">
+    <a class="brand" href="../">
+      <img src="../assets/icon.png" alt="" width="32" height="32">
+      <span>Norwegian 4x4</span>
+    </a>
+    <a class="badge-link" href="https://apps.apple.com/app/norwegian-4x4-workout/id6762572409" aria-label="Download Norwegian 4x4 on the App Store">
+      <img src="../assets/app-store-badge-white.svg" alt="Download on the App Store" width="144" height="48">
+    </a>
+  </div>
+</header>
+
+<main class="article">
+  <div class="shell">
+
+    <div class="article-head">
+      <p class="crumb"><a href="../">Norwegian 4x4</a> &middot; Calculator</p>
+      <h1>Norwegian 4×4 heart rate zone calculator</h1>
+      <p class="lede">Enter your age to see the heart rate to hold in each 4-minute interval and in the recoveries between them. If you know your measured maximum, enter that instead: it beats any formula.</p>
+      <p class="byline">By the maker of Norwegian 4x4. Updated December 2026.</p>
+    </div>
+
+    <div class="article-body">
+
+      <div class="card" style="margin-top: 8px">
+        <form class="calc-form" id="calc" onsubmit="return false" novalidate>
+          <div class="field">
+            <label for="age">Your age</label>
+            <input id="age" name="age" type="number" inputmode="numeric" min="10" max="100" value="40" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="max">Measured max heart rate <span class="opt">(optional)</span></label>
+            <input id="max" name="max" type="number" inputmode="numeric" min="100" max="230" placeholder="bpm" autocomplete="off">
+            <small>Leave empty to estimate it from your age.</small>
+          </div>
+        </form>
+        <dl class="calc-out" aria-live="polite">
+          <div class="stat"><dt>Max heart rate</dt><dd><span id="o-max">180</span> <small>bpm</small></dd><p class="stat-note" id="o-src">Estimated: 208 &minus; 0.7 &times; 40</p></div>
+          <div class="stat stat-hot"><dt>Interval zone, 85&ndash;95%</dt><dd><span id="o-int">153&ndash;171</span> <small>bpm</small></dd><p class="stat-note">Reach about <span id="o-aim">162</span> bpm by the end of each interval</p></div>
+          <div class="stat stat-easy"><dt>Warm-up and recovery, 60&ndash;70%</dt><dd><span id="o-easy">108&ndash;126</span> <small>bpm</small></dd><p class="stat-note">Easy, keep moving</p></div>
+        </dl>
+      </div>
+      <noscript><p class="fineprint">The calculator needs JavaScript. The table below gives the same numbers by age.</p></noscript>
+
+      <h2>How the numbers are worked out</h2>
+      <p>These are the same numbers the Norwegian 4x4 app uses. Your maximum heart rate is estimated with the Tanaka formula, <strong>208 &minus; 0.7 &times; age</strong>, unless you enter a measured maximum.<sup><a href="#ref-1">1</a></sup> The interval zone is <strong>85 to 95%</strong> of that maximum, the range used in the original Norwegian 4x4 trials.<sup><a href="#ref-2">2</a></sup> The warm-up, recoveries and cool-down sit at <strong>60 to 70%</strong>. Every number is rounded to the nearest beat.</p>
+      <p>Take the first 60 to 90 seconds of each interval to climb into the zone, then hold it. Heart rate lags effort by 30 to 60 seconds, so judge an interval by the last two minutes, not the first.</p>
+
+      <div class="callout">
+        <h3>An estimate is a starting point</h3>
+        <p>Age formulas describe groups, not individuals. Two 40-year-olds can have true maximums 20 bpm apart. If the zone feels far too easy or impossible to reach, trust a measured maximum over the formula. The Norwegian 4x4 app has a guided max heart rate test, and after each workout it asks how hard the session felt and can suggest a higher maximum.</p>
+      </div>
+
+      <h2>Norwegian 4×4 heart rate zones by age</h2>
+      <p>Estimated with 208 &minus; 0.7 &times; age. All figures in beats per minute.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Estimated maximum heart rate and Norwegian 4x4 zones, ages 20 to 80.</caption>
+          <thead><tr><th scope="col">Age</th><th scope="col">Max HR</th><th scope="col">Interval, 85&ndash;95%</th><th scope="col">Aim, 90%</th><th scope="col">Recovery, 60&ndash;70%</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">20</th><td>194</td><td>165&ndash;184</td><td>175</td><td>116&ndash;136</td></tr>
+            <tr><th scope="row">25</th><td>191</td><td>162&ndash;181</td><td>172</td><td>115&ndash;134</td></tr>
+            <tr><th scope="row">30</th><td>187</td><td>159&ndash;178</td><td>168</td><td>112&ndash;131</td></tr>
+            <tr><th scope="row">35</th><td>184</td><td>156&ndash;175</td><td>166</td><td>110&ndash;129</td></tr>
+            <tr><th scope="row">40</th><td>180</td><td>153&ndash;171</td><td>162</td><td>108&ndash;126</td></tr>
+            <tr><th scope="row">45</th><td>177</td><td>150&ndash;168</td><td>159</td><td>106&ndash;124</td></tr>
+            <tr><th scope="row">50</th><td>173</td><td>147&ndash;164</td><td>156</td><td>104&ndash;121</td></tr>
+            <tr><th scope="row">55</th><td>170</td><td>145&ndash;162</td><td>153</td><td>102&ndash;119</td></tr>
+            <tr><th scope="row">60</th><td>166</td><td>141&ndash;158</td><td>149</td><td>100&ndash;116</td></tr>
+            <tr><th scope="row">65</th><td>163</td><td>139&ndash;155</td><td>147</td><td>98&ndash;114</td></tr>
+            <tr><th scope="row">70</th><td>159</td><td>135&ndash;151</td><td>143</td><td>95&ndash;111</td></tr>
+            <tr><th scope="row">75</th><td>156</td><td>133&ndash;148</td><td>140</td><td>94&ndash;109</td></tr>
+            <tr><th scope="row">80</th><td>152</td><td>129&ndash;144</td><td>137</td><td>91&ndash;106</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Common questions</h2>
+      <div class="faq">
+        <details>
+          <summary>What heart rate should I aim for in a Norwegian 4×4 interval?</summary>
+          <p>85 to 95% of your maximum heart rate. For a 40-year-old with an estimated maximum of 180 bpm, that is 153 to 171 bpm. Aim to reach about 90% (162 bpm in that example) by the end of each interval; the top of the range is a ceiling, not a goal.</p>
+        </details>
+        <details>
+          <summary>How do I estimate my maximum heart rate?</summary>
+          <p>The Tanaka formula, 208 − 0.7 × age, is a common estimate and the one the Norwegian 4x4 app uses by default. For an individual it can be off by 10 bpm or more, so a measured maximum from a guided test is better if you train by heart rate.</p>
+        </details>
+        <details>
+          <summary>Why not use 220 minus age?</summary>
+          <p>220 − age is the older rule of thumb. A 2001 analysis of 351 studies found it underestimates maximum heart rate in older adults; the Tanaka formula, 208 − 0.7 × age, came out of that analysis. The two give the same answer at 40 and drift apart above and below it.</p>
+        </details>
+        <details>
+          <summary>What if my heart rate never reaches the zone?</summary>
+          <p>First check the effort: in the last two minutes of an interval you should only manage a few words at a time. If the effort is truly hard and your heart rate still stays below the zone, your real maximum is probably lower than the estimate. Enter a measured maximum, or use the lower number your heart rate actually reaches.</p>
+        </details>
+        <details>
+          <summary>Is the recovery zone the same as the warm-up?</summary>
+          <p>Yes, in the Norwegian 4x4 app the warm-up, the three-minute recoveries and the cool-down all use 60 to 70% of maximum heart rate: easy, and still moving.</p>
+        </details>
+      </div>
+
+      <h2>Let the app do the math</h2>
+      <p>Norwegian 4x4 shows your live heart rate against these zones during every interval, using an Apple Watch or a Bluetooth heart rate strap, and tells you in plain words whether to push harder, hold, or ease up. New to the workout? Read <a href="../what-is-the-norwegian-4x4-workout/">what the Norwegian 4x4 is and how to run it</a>.</p>
+      <div class="cta-row" style="margin-top: 28px">
+        <a class="badge-link" href="https://apps.apple.com/app/norwegian-4x4-workout/id6762572409" aria-label="Download Norwegian 4x4 on the App Store">
+          <img src="../assets/app-store-badge-white.svg" alt="Download on the App Store" width="144" height="48">
+        </a>
+        <span class="fineprint">First workout free &middot; one-time purchase</span>
+      </div>
+
+      <h3 style="margin-top: 32px">References</h3>
+      <ol class="refs">
+        <li id="ref-1">Tanaka H, Monahan KD, Seals DR. <a href="https://doi.org/10.1016/S0735-1097(00)01054-8">Age-predicted maximal heart rate revisited</a>. <em>Journal of the American College of Cardiology</em>, 2001;37(1):153&ndash;156.</li>
+        <li id="ref-2">Helgerud J, et al. <a href="https://doi.org/10.1249/mss.0b013e3180304570">Aerobic high-intensity intervals improve VO₂max more than moderate training</a>. <em>Medicine and Science in Sports and Exercise</em>, 2007;39(4):665&ndash;671.</li>
+      </ol>
+
+      <p class="fineprint" style="margin-top: 32px">General training information, not medical advice. Heart rate medication, such as beta blockers, changes these numbers. If you are new to hard exercise, pregnant, or managing a heart condition, speak to a doctor first.</p>
+
+      <script>
+      (function () {
+        var age = document.getElementById('age'), max = document.getElementById('max');
+        function set(id, t) { document.getElementById(id).textContent = t; }
+        function run() {
+          var a = parseInt(age.value, 10), m = parseInt(max.value, 10), hr, src;
+          if (m >= 100 && m <= 230) { hr = m; src = 'Your measured maximum'; }
+          else if (a >= 10 && a <= 100) { hr = Math.round(208 - 0.7 * a); src = 'Estimated: 208 − 0.7 × ' + a; }
+          else { set('o-src', 'Enter an age from 10 to 100'); return; }
+          var r = function (p) { return Math.round(p * hr); };
+          set('o-max', hr); set('o-src', src);
+          set('o-int', r(0.85) + '–' + r(0.95)); set('o-aim', r(0.9));
+          set('o-easy', r(0.6) + '–' + r(0.7));
+        }
+        age.addEventListener('input', run); max.addEventListener('input', run); run();
+      })();
+      </script>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="shell">
+    <span>Norwegian 4x4</span>
+    <span class="spacer"></span>
+    <a href="../">Home</a>
+    <a href="../privacy-policy">Privacy</a>
+    <a href="../support">Support</a>
+    <a href="mailto:alicedevwin@icloud.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
