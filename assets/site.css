@@ -545,4 +545,13 @@ tr.ours th, tr.ours td { background: var(--glass-hi); }
 .calc-out dd { font-size: 27px; white-space: nowrap; }
 .article-body .callout h3 { margin-top: 0; margin-bottom: 8px; }
 .article-body .callout p + p { margin-top: 12px; }
-.article-body .table-wrap.cmp { width: min(calc(var(--shell) - 2 * var(--gut)), calc(100vw - 2 * var(--gut))); }
+.article-body .table-wrap.cmp, .article-body .table-wrap.feat { width: min(calc(var(--shell) - 2 * var(--gut)), calc(100vw - 2 * var(--gut))); }
+.table-wrap.feat table { min-width: 680px; }
+.table-wrap.feat th, .table-wrap.feat td { font-size: 15px; }
+.table-wrap.feat td { white-space: nowrap; }
+.yes { color: var(--inzone); font-weight: 700; font-size: 18px; }
+.best-for li.ours { color: var(--ink); }
+.article-body .best-for { list-style: none; padding-left: 0; }
+.article-body .best-for li { padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; }
+.article-body .best-for li + li { margin-top: 10px; }
+.article-body .best-for li.ours { background: var(--glass-hi); border-color: var(--line-hi); }
