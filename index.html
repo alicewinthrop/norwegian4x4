@@ -75,6 +75,16 @@
     },
     {
       "@type": "Question",
+      "name": "How does the max heart rate test work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "After a short readiness check, you warm up for 10 minutes, then climb through eight 1-minute steps that get harder, and finish with up to 2 minutes all-out before a 10-minute cool-down. It takes about 30 minutes and needs heart rate from an Apple Watch or a Bluetooth monitor. The test is free, doesn't use up your free workout, and changes your zones only if you choose to use the result. A maximal effort carries real risk for some people: it is a guide for setting training zones, not a medical test. Only do it if you are healthy and used to hard exercise, and check with your doctor if you have any doubt." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which heart rate settings can I change?",
+      "acceptedAnswer": { "@type": "Answer", "text": "In Settings you can add your date of birth for an age-based estimate, enter your max heart rate yourself, or start the guided test. Under Heart rate monitor you can pair a Bluetooth monitor, switch to a different one or forget it, and, if you also wear an Apple Watch, choose which source to use when both are on." }
+    },
+    {
+      "@type": "Question",
       "name": "Can I change the interval durations?",
       "acceptedAnswer": { "@type": "Answer", "text": "The 4x4 protocol uses 4-minute intervals and 3-minute recoveries, and those stay fixed. In Settings you can choose 4, 5 or 6 intervals and adjust the warm-up and cool-down durations." }
     },
@@ -217,8 +227,42 @@
 
       <div class="feature reveal">
         <div class="feature-copy">
+          <h3>Zones from your real max, not an age formula</h3>
+          <p>Every zone in the app is a share of your maximum heart rate. The usual age formula gives a population average, and many people sit 10 bpm or more above or below it. If yours is off, every interval is aimed at the wrong number.</p>
+          <p>The free guided test measures yours. It doesn&rsquo;t count as your free workout, and it works with any cardio you can push to your limit: a run, a bike, a rower, a ski erg or a long hill.</p>
+          <figure class="test-shape" aria-label="Shape of the test: a long easy warm-up, eight one-minute steps that climb from amber to red, a short all-out push at the top, then a long easy cool-down.">
+            <div class="ts-bars" aria-hidden="true">
+      <span class="ts-bar" style="flex:10;height:26%;background:var(--warmup)"></span>
+      <span class="ts-bar" style="flex:1;height:40%;background:#F59E0B"></span>
+      <span class="ts-bar" style="flex:1;height:46%;background:#F4900F"></span>
+      <span class="ts-bar" style="flex:1;height:52%;background:#F38213"></span>
+      <span class="ts-bar" style="flex:1;height:58%;background:#F27417"></span>
+      <span class="ts-bar" style="flex:1;height:64%;background:#F1661B"></span>
+      <span class="ts-bar" style="flex:1;height:70%;background:#F0581F"></span>
+      <span class="ts-bar" style="flex:1;height:76%;background:#EF4A23"></span>
+      <span class="ts-bar" style="flex:1;height:82%;background:#EE3C27"></span>
+      <span class="ts-bar" style="flex:2;height:100%;background:var(--interval)"></span>
+      <span class="ts-bar" style="flex:10;height:22%;background:var(--recovery)"></span>
+            </div>
+            <figcaption class="ts-legend">
+              <span><b style="color:var(--warmup)">Warm-up</b> 10 min easy</span>
+              <span><b style="color:#F0581F">Ramp</b> 8 &times; 1 min, getting harder</span>
+              <span><b style="color:var(--interval)">Final push</b> up to 2 min all-out</span>
+              <span><b style="color:var(--recovery)">Cool-down</b> 10 min easy</span>
+            </figcaption>
+          </figure>
+          <p>A short readiness check comes first. The app takes your highest steady reading, tells you if the data looks patchy, and changes your zones only when you tap to use the result. Settings shows when you tested, and suggests a retest after a year.</p>
+        </div>
+        <div class="feature-media frame">
+          <img src="assets/screenshots/iphone/max-hr-test.webp" alt="Max heart rate test screen: a warm-up of 10 minutes easy, a ramp of eight 1-minute steps getting harder, a final push of up to 2 minutes all-out, and a 10-minute easy cool-down, with a safety note." width="720" height="1565" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature reveal">
+        <div class="feature-copy">
           <h3>Your watch or your strap does the measuring</h3>
-          <p>Heart rate can come from an Apple Watch or any Bluetooth heart rate monitor, like a chest strap or a watch in broadcast mode. Whatever you use, the app reads it live and shows the phase, the countdown, and your zone.</p>
+          <p>Heart rate can come from an Apple Watch or any Bluetooth heart rate monitor, like a chest strap, an armband or a watch in broadcast mode. Whatever you use, the app reads it live and shows the phase, the countdown, and your zone.</p>
+          <p>Pairing a monitor takes about a minute, from the Home screen or from Settings. Once it&rsquo;s paired, Home shows its live reading, so you know it works before you start. Wear a watch and a strap together? Choose in Settings which one leads.</p>
           <p>On the Apple Watch, phase color tells you where you are without reading a word: amber warm-up, red interval, blue recovery, purple cool-down. No monitor at all? The timer still runs on iPhone alone.</p>
         </div>
         <div class="feature-media watch-row">
@@ -383,6 +427,15 @@
         <details>
           <summary>How do I set my maximum heart rate?</summary>
           <p>Measure it with the guided max heart rate test in Settings, or enter a value you know. Otherwise the app estimates it from your date of birth using the Tanaka formula (208 - 0.7 x age), which can be 10 bpm or more off for an individual.</p>
+        </details>
+        <details>
+          <summary>How does the max heart rate test work?</summary>
+          <p>After a short readiness check, you warm up for 10 minutes, then climb through eight 1-minute steps that get harder, and finish with up to 2 minutes all-out before a 10-minute cool-down. It takes about 30 minutes and needs heart rate from an Apple Watch or a Bluetooth monitor. The test is free, doesn&rsquo;t use up your free workout, and changes your zones only if you choose to use the result.</p>
+          <p>A maximal effort carries real risk for some people. It is a guide for setting training zones, not a medical test. Only do it if you are healthy and used to hard exercise, and check with your doctor if you have any doubt.</p>
+        </details>
+        <details>
+          <summary>Which heart rate settings can I change?</summary>
+          <p>In Settings you can add your date of birth for an age-based estimate, enter your max heart rate yourself, or start the guided test. Under Heart rate monitor you can pair a Bluetooth monitor, switch to a different one or forget it, and, if you also wear an Apple Watch, choose which source to use when both are on.</p>
         </details>
         <details>
           <summary>Can I change the interval durations?</summary>
