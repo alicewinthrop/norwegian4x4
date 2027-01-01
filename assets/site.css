@@ -587,3 +587,10 @@ tr.ours th, tr.ours td { background: var(--glass-hi); }
 .article-body .guide-list a { text-decoration: none; }
 .article-body .guide-list a:hover strong { text-decoration: underline; }
 .site-foot .foot-badge { flex-basis: 100%; margin-top: 8px; }
+
+/* ---------- max HR test shape ---------- */
+.test-shape { margin: 4px 0 0; }
+.ts-bars { display: flex; align-items: flex-end; gap: 3px; height: 96px; padding: 12px; border: 1px solid var(--line); border-radius: var(--r-card); background: var(--glass); }
+.ts-bar { display: block; min-width: 0; border-radius: 4px 4px 2px 2px; }
+.ts-legend { display: grid; gap: 6px 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); margin-top: 12px; color: var(--ink-2); font-size: 15px; }
+.ts-legend b { font-weight: 700; margin-right: 4px; }
